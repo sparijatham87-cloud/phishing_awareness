@@ -1,0 +1,6 @@
+{
+  "name": "CyberGuard Phishing Lab",
+  "description": "An immersive, enterprise-grade cybersecurity awareness platform featuring realistic attack simulations, global threat monitoring, and forensic investigation labs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
